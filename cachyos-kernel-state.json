@@ -1,6 +1,5 @@
 {
-  "linux-cachyos": "7.4.0-4",
-  "linux-cachyos-bore": "7.4.0-4",
-  "linux-cachyos-eevdf": "7.4.0-4",
-  "linux-cachyos-lts": "6.18.69-1"
+  "linux-cachyos": "7.4.0-5",
+  "linux-cachyos-bore": "7.4.0-5",
+  "linux-cachyos-eevdf": "7.4.0-5"
 }
